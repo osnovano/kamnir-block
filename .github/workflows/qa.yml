@@ -22,6 +22,8 @@ jobs:
           PYTHON: python
         run: bash sources/build.sh
       - uses: fonttools/setup-fontspector@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Check Google Fonts profile
         run: fontspector --profile googlefonts -l warn --ghmarkdown fontspector.md --html fontspector.html fonts/ttf/*.ttf
       - name: Upload QA outputs
