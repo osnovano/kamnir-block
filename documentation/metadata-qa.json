@@ -1,0 +1,52 @@
+[
+  {
+    "font": "KamnirBlock-Black.ttf",
+    "version": "0.921",
+    "encoded": 608,
+    "glyphs": 613,
+    "weight": 900,
+    "copyright_matches_license": true,
+    "previous_ttf_outlines_and_metrics_unchanged": true,
+    "woff2_outlines_and_metrics_match_ttf": true
+  },
+  {
+    "font": "KamnirBlock-Bold.ttf",
+    "version": "0.921",
+    "encoded": 608,
+    "glyphs": 613,
+    "weight": 700,
+    "copyright_matches_license": true,
+    "previous_ttf_outlines_and_metrics_unchanged": true,
+    "woff2_outlines_and_metrics_match_ttf": true
+  },
+  {
+    "font": "KamnirBlock-Light.ttf",
+    "version": "0.921",
+    "encoded": 608,
+    "glyphs": 613,
+    "weight": 300,
+    "copyright_matches_license": true,
+    "previous_ttf_outlines_and_metrics_unchanged": true,
+    "woff2_outlines_and_metrics_match_ttf": true
+  },
+  {
+    "font": "KamnirBlock-Medium.ttf",
+    "version": "0.921",
+    "encoded": 608,
+    "glyphs": 613,
+    "weight": 500,
+    "copyright_matches_license": true,
+    "previous_ttf_outlines_and_metrics_unchanged": true,
+    "woff2_outlines_and_metrics_match_ttf": true
+  },
+  {
+    "font": "KamnirBlock-Regular.ttf",
+    "version": "0.921",
+    "encoded": 608,
+    "glyphs": 613,
+    "weight": 400,
+    "copyright_matches_license": true,
+    "previous_ttf_outlines_and_metrics_unchanged": true,
+    "woff2_outlines_and_metrics_match_ttf": true
+  }
+]

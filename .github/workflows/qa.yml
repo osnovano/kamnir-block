@@ -1,0 +1,35 @@
+name: Build and font QA
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v3
+        with:
+          environment-file: environment.yml
+          init-shell: bash
+          cache-environment: true
+      - name: Build
+        shell: bash -el {0}
+        env:
+          GITHUB_OWNER: ${{ github.repository_owner }}
+          PYTHON: python
+        run: bash sources/build.sh
+      - uses: fonttools/setup-fontspector@main
+      - name: Check Google Fonts profile
+        run: fontspector --profile googlefonts -l warn --ghmarkdown fontspector.md --html fontspector.html fonts/ttf/*.ttf
+      - name: Upload QA outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: font-qa
+          path: |
+            fontspector.md
+            fontspector.html
+            fonts/

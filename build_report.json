@@ -1,0 +1,67 @@
+[
+  {
+    "name": "KamnirBlock-Light",
+    "family": "Kamnir Block",
+    "style": "Light",
+    "weight": 300,
+    "characters": 608,
+    "pairs": 272,
+    "bounds": [
+      -421,
+      918
+    ],
+    "missing": []
+  },
+  {
+    "name": "KamnirBlock-Regular",
+    "family": "Kamnir Block",
+    "style": "Regular",
+    "weight": 400,
+    "characters": 608,
+    "pairs": 272,
+    "bounds": [
+      -423,
+      918
+    ],
+    "missing": []
+  },
+  {
+    "name": "KamnirBlock-Medium",
+    "family": "Kamnir Block",
+    "style": "Medium",
+    "weight": 500,
+    "characters": 608,
+    "pairs": 272,
+    "bounds": [
+      -430,
+      925
+    ],
+    "missing": []
+  },
+  {
+    "name": "KamnirBlock-Bold",
+    "family": "Kamnir Block",
+    "style": "Bold",
+    "weight": 700,
+    "characters": 608,
+    "pairs": 272,
+    "bounds": [
+      -437,
+      937
+    ],
+    "missing": []
+  },
+  {
+    "name": "KamnirBlock-Black",
+    "family": "Kamnir Block",
+    "style": "Black",
+    "weight": 900,
+    "characters": 608,
+    "pairs": 272,
+    "bounds": [
+      -441,
+      944
+    ],
+    "missing": []
+  }
+]

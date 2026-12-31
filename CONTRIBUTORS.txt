@@ -1,0 +1,2 @@
+# Human contributors should be listed here after the project owner confirms their public attribution.
+# Procedural source and technical packaging were developed with AI assistance.

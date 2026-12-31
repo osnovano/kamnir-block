@@ -1,0 +1,4 @@
+fonttools==4.57.0
+ufoLib2==0.17.1
+Brotli==1.1.0
+# GDAL Python bindings installed separately; match your system GDAL version. Tested with GDAL 3.10.3.

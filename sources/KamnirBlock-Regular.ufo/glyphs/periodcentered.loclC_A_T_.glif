@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered.loclCAT" format="2">
+  <advance width="157"/>
+  <outline>
+    <contour>
+      <point x="119" y="308" type="line"/>
+      <point x="125" y="303" type="line"/>
+      <point x="125" y="227" type="line"/>
+      <point x="119" y="223" type="line"/>
+      <point x="37" y="223" type="line"/>
+      <point x="32" y="227" type="line"/>
+      <point x="32" y="303" type="line"/>
+      <point x="37" y="308" type="line"/>
+    </contour>
+  </outline>
+</glyph>

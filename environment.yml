@@ -1,0 +1,11 @@
+name: kamnir-build
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - gdal=3.10.3
+  - pip
+  - pip:
+      - fonttools==4.57.0
+      - ufoLib2==0.17.1
+      - Brotli==1.1.0

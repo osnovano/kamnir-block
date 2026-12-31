@@ -1,0 +1,92 @@
+[
+  {
+    "font": "KamnirBlock-Black.ttf",
+    "encoded": 608,
+    "glyphs": 613,
+    "GF_core_encoded": 319,
+    "missing": [],
+    "unencoded_helpers": [
+      ".notdef",
+      "caroncomb.alt",
+      "idotaccent",
+      "periodcentered.loclCAT",
+      "periodcentered.loclCAT.case"
+    ],
+    "changed_previous": [
+      "U+0135"
+    ],
+    "format_outline_and_metric_match": true
+  },
+  {
+    "font": "KamnirBlock-Bold.ttf",
+    "encoded": 608,
+    "glyphs": 613,
+    "GF_core_encoded": 319,
+    "missing": [],
+    "unencoded_helpers": [
+      ".notdef",
+      "caroncomb.alt",
+      "idotaccent",
+      "periodcentered.loclCAT",
+      "periodcentered.loclCAT.case"
+    ],
+    "changed_previous": [
+      "U+0135"
+    ],
+    "format_outline_and_metric_match": true
+  },
+  {
+    "font": "KamnirBlock-Light.ttf",
+    "encoded": 608,
+    "glyphs": 613,
+    "GF_core_encoded": 319,
+    "missing": [],
+    "unencoded_helpers": [
+      ".notdef",
+      "caroncomb.alt",
+      "idotaccent",
+      "periodcentered.loclCAT",
+      "periodcentered.loclCAT.case"
+    ],
+    "changed_previous": [
+      "U+0135"
+    ],
+    "format_outline_and_metric_match": true
+  },
+  {
+    "font": "KamnirBlock-Medium.ttf",
+    "encoded": 608,
+    "glyphs": 613,
+    "GF_core_encoded": 319,
+    "missing": [],
+    "unencoded_helpers": [
+      ".notdef",
+      "caroncomb.alt",
+      "idotaccent",
+      "periodcentered.loclCAT",
+      "periodcentered.loclCAT.case"
+    ],
+    "changed_previous": [
+      "U+0135"
+    ],
+    "format_outline_and_metric_match": true
+  },
+  {
+    "font": "KamnirBlock-Regular.ttf",
+    "encoded": 608,
+    "glyphs": 613,
+    "GF_core_encoded": 319,
+    "missing": [],
+    "unencoded_helpers": [
+      ".notdef",
+      "caroncomb.alt",
+      "idotaccent",
+      "periodcentered.loclCAT",
+      "periodcentered.loclCAT.case"
+    ],
+    "changed_previous": [
+      "U+0135"
+    ],
+    "format_outline_and_metric_match": true
+  }
+]
