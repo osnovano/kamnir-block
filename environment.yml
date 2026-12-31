@@ -6,6 +6,7 @@ dependencies:
   - gdal=3.10.3
   - pip
   - pip:
+      - setuptools==80.9.0
       - fonttools==4.57.0
       - ufoLib2==0.17.1
       - Brotli==1.1.0
